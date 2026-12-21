@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Responsive Product Pricing Cards</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <section class="pricing-section">
+    <div class="container">
+      <header class="pricing-header">
+        <h1>Simple, Transparent Pricing</h1>
+        <p>Choose the plan that fits your workflow. Switch anytime.</p>
+
+        <div class="billing-toggle" role="group" aria-label="Billing cycle">
+          <button
+            type="button"
+            class="toggle-btn active"
+            data-billing="monthly"
+            aria-pressed="true"
+          >
+            Monthly
+          </button>
+          <button
+            type="button"
+            class="toggle-btn"
+            data-billing="yearly"
+            aria-pressed="false"
+          >
+            Yearly <span class="save-tag">Save 20%</span>
+          </button>
+        </div>
+      </header>
+
+      <div class="pricing-grid">
+        <!-- Starter Plan -->
+        <article class="card">
+          <h2 class="plan-name">Starter</h2>
+          <p class="plan-desc">For individuals and small side projects.</p>
+          <p class="price" data-monthly="15" data-yearly="12">
+            <span class="currency">$</span>
+            <span class="amount">15</span>
+            <span class="period">/mo</span>
+          </p>
+          <p class="billing-note" data-monthly="Billed monthly" data-yearly="Billed $144 yearly">
+            Billed monthly
+          </p>
+          <ul class="features">
+            <li>Up to 3 active projects</li>
+            <li>5 GB cloud storage</li>
+            <li>Basic analytics dashboard</li>
+            <li>Email support</li>
+          </ul>
+          <button type="button" class="cta-btn">Get Started</button>
+        </article>
+
+        <!-- Pro Plan (Popular) -->
+        <article class="card popular">
+          <span class="badge">Popular</span>
+          <h2 class="plan-name">Pro</h2>
+          <p class="plan-desc">For growing teams that need more power.</p>
+          <p class="price" data-monthly="35" data-yearly="28">
+            <span class="currency">$</span>
+            <span class="amount">35</span>
+            <span class="period">/mo</span>
+          </p>
+          <p class="billing-note" data-monthly="Billed monthly" data-yearly="Billed $336 yearly">
+            Billed monthly
+          </p>
+          <ul class="features">
+            <li>Unlimited active projects</li>
+            <li>100 GB cloud storage</li>
+            <li>Advanced analytics & reports</li>
+            <li>Priority email & chat support</li>
+            <li>Custom team permissions</li>
+          </ul>
+          <button type="button" class="cta-btn primary">Start Free Trial</button>
+        </article>
+
+        <!-- Enterprise Plan (Best Value) -->
+        <article class="card best-value">
+          <span class="badge value-badge">Best Value</span>
+          <h2 class="plan-name">Business</h2>
+          <p class="plan-desc">For larger organizations scaling fast.</p>
+          <p class="price" data-monthly="75" data-yearly="60">
+            <span class="currency">$</span>
+            <span class="amount">75</span>
+            <span class="period">/mo</span>
+          </p>
+          <p class="billing-note" data-monthly="Billed monthly" data-yearly="Billed $720 yearly">
+            Billed monthly
+          </p>
+          <ul class="features">
+            <li>Unlimited projects & members</li>
+            <li>1 TB cloud storage</li>
+            <li>Dedicated account manager</li>
+            <li>SSO & enhanced security</li>
+            <li>24/7 priority support</li>
+          </ul>
+          <button type="button" class="cta-btn">Choose Business</button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
